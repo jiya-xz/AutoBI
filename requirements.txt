@@ -1,0 +1,6 @@
+Flask                           # Flask is used to create the web application, frontend
+pandas                          # pandas is used to read the excel file and perform data manipulation, backend
+numpy                           # numpy is used to perform mathematical operations on the data, backend
+plotly                          # plotly is used to create interactive visualizations, visualization
+openpyxl                        # openpyxl is used to read and write Excel files, backend
+xlrd                            # xlrd is used to read Excel files, backend
